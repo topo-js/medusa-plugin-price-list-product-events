@@ -1,6 +1,10 @@
 import type { EmitPriceListProductEventsWorkflowInput } from "../types";
 
-type Rows = Record<string, any>[];
+// The fields read from the price and price_set rows Query returns.
+type Rows = {
+  price_set_id?: unknown;
+  variant?: { product_id?: unknown } | null;
+}[];
 
 // The slice of Query used here, so unit tests can pass a plain object.
 export type PriceListProductsQuery = {
