@@ -1,6 +1,6 @@
 {
   "name": "@topo-js/medusa-plugin-price-list-product-events",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Medusa 2 plugin that emits product.updated for the products a price list change affects (created, updated, deleted, prices added/updated/removed, start or end date reached), so search indexes, feeds, sitemaps and storefront caches pick up sale prices.",
   "license": "MIT",
   "author": "TOPO",
